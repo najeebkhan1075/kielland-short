@@ -1,0 +1,86 @@
+name: Render KiellandShort 2K
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 0, end: 97 }
+          - { start: 98, end: 195 }
+          - { start: 196, end: 293 }
+          - { start: 294, end: 391 }
+          - { start: 392, end: 489 }
+          - { start: 490, end: 587 }
+          - { start: 588, end: 685 }
+          - { start: 686, end: 783 }
+          - { start: 784, end: 881 }
+          - { start: 882, end: 979 }
+          - { start: 980, end: 1077 }
+          - { start: 1078, end: 1175 }
+          - { start: 1176, end: 1273 }
+          - { start: 1274, end: 1371 }
+          - { start: 1372, end: 1469 }
+          - { start: 1470, end: 1567 }
+          - { start: 1568, end: 1665 }
+          - { start: 1666, end: 1763 }
+          - { start: 1764, end: 1861 }
+          - { start: 1862, end: 1956 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install deps and Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npm ci
+          npx remotion browser ensure
+      - name: Render chunk frames (per-frame jpeg, resume-safe)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Upload chunk frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.start }}-${{ matrix.end }}
+          path: remotion/out/frames/*.jpeg
+          if-no-files-found: error
+  stitch:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download all chunk frames
+        uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: all-frames
+          merge-multiple: true
+      - name: Verify frame count and stitch (image2, -framerate 30 before -i, no -shortest)
+        run: |
+          count=$(ls all-frames/*.jpeg | wc -l)
+          echo "frames: $count"
+          test "$count" -eq 1957
+          ffmpeg -y -v error -framerate 30 -i all-frames/%05d.jpeg -c:v libx264 -crf 16 -pix_fmt yuv420p silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k kielland-final.mp4
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=width,height,r_frame_rate,nb_read_frames -show_entries format=duration -of default=nw=1 kielland-final.mp4
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: kielland-final
+          path: kielland-final.mp4
+          if-no-files-found: error
+      - name: Backup frames artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kielland-frames-backup
+          path: all-frames/*.jpeg
+          if-no-files-found: error
