@@ -1,0 +1,1137 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.169
+ },
+ {
+  "word": "hidden",
+  "start": 0.209,
+  "end": 0.506
+ },
+ {
+  "word": "crack",
+  "start": 0.546,
+  "end": 0.8
+ },
+ {
+  "word": "brought",
+  "start": 0.84,
+  "end": 1.179
+ },
+ {
+  "word": "down",
+  "start": 1.219,
+  "end": 1.431
+ },
+ {
+  "word": "a",
+  "start": 1.471,
+  "end": 1.556
+ },
+ {
+  "word": "floating",
+  "start": 1.596,
+  "end": 1.977
+ },
+ {
+  "word": "hotel",
+  "start": 2.017,
+  "end": 2.271
+ },
+ {
+  "word": "in",
+  "start": 2.311,
+  "end": 2.438
+ },
+ {
+  "word": "twenty",
+  "start": 2.478,
+  "end": 2.775
+ },
+ {
+  "word": "minutes.",
+  "start": 2.815,
+  "end": 3.196
+ },
+ {
+  "word": "On",
+  "start": 3.196,
+  "end": 3.319
+ },
+ {
+  "word": "the",
+  "start": 3.359,
+  "end": 3.522
+ },
+ {
+  "word": "twenty-seventh",
+  "start": 3.562,
+  "end": 4.175
+ },
+ {
+  "word": "of",
+  "start": 4.215,
+  "end": 4.338
+ },
+ {
+  "word": "March,",
+  "start": 4.378,
+  "end": 4.664
+ },
+ {
+  "word": "nineteen",
+  "start": 4.704,
+  "end": 5.072
+ },
+ {
+  "word": "eighty,",
+  "start": 5.112,
+  "end": 5.439
+ },
+ {
+  "word": "the",
+  "start": 5.479,
+  "end": 5.642
+ },
+ {
+  "word": "Alexander",
+  "start": 5.682,
+  "end": 6.091
+ },
+ {
+  "word": "Kielland",
+  "start": 6.131,
+  "end": 6.499
+ },
+ {
+  "word": "sat",
+  "start": 6.539,
+  "end": 6.702
+ },
+ {
+  "word": "in",
+  "start": 6.742,
+  "end": 6.865
+ },
+ {
+  "word": "the",
+  "start": 6.905,
+  "end": 7.068
+ },
+ {
+  "word": "Ekofisk",
+  "start": 7.108,
+  "end": 7.435
+ },
+ {
+  "word": "field,",
+  "start": 7.475,
+  "end": 7.761
+ },
+ {
+  "word": "in",
+  "start": 7.801,
+  "end": 7.924
+ },
+ {
+  "word": "the",
+  "start": 7.964,
+  "end": 8.127
+ },
+ {
+  "word": "North",
+  "start": 8.167,
+  "end": 8.413
+ },
+ {
+  "word": "Sea.",
+  "start": 8.453,
+  "end": 8.657
+ },
+ {
+  "word": "It",
+  "start": 8.657,
+  "end": 8.781
+ },
+ {
+  "word": "was",
+  "start": 8.821,
+  "end": 8.986
+ },
+ {
+  "word": "a",
+  "start": 9.026,
+  "end": 9.109
+ },
+ {
+  "word": "semi-submersible",
+  "start": 9.149,
+  "end": 9.852
+ },
+ {
+  "word": "accommodation",
+  "start": 9.892,
+  "end": 10.471
+ },
+ {
+  "word": "rig,",
+  "start": 10.511,
+  "end": 10.718
+ },
+ {
+  "word": "a",
+  "start": 10.758,
+  "end": 10.84
+ },
+ {
+  "word": "home",
+  "start": 10.88,
+  "end": 11.087
+ },
+ {
+  "word": "for",
+  "start": 11.127,
+  "end": 11.293
+ },
+ {
+  "word": "offshore",
+  "start": 11.333,
+  "end": 11.705
+ },
+ {
+  "word": "workers,",
+  "start": 11.745,
+  "end": 12.117
+ },
+ {
+  "word": "held",
+  "start": 12.157,
+  "end": 12.364
+ },
+ {
+  "word": "above",
+  "start": 12.404,
+  "end": 12.652
+ },
+ {
+  "word": "the",
+  "start": 12.692,
+  "end": 12.857
+ },
+ {
+  "word": "waves",
+  "start": 12.897,
+  "end": 13.145
+ },
+ {
+  "word": "on",
+  "start": 13.185,
+  "end": 13.309
+ },
+ {
+  "word": "five",
+  "start": 13.349,
+  "end": 13.556
+ },
+ {
+  "word": "huge",
+  "start": 13.596,
+  "end": 13.803
+ },
+ {
+  "word": "legs.",
+  "start": 13.843,
+  "end": 14.091
+ },
+ {
+  "word": "Two",
+  "start": 14.091,
+  "end": 14.241
+ },
+ {
+  "word": "hundred",
+  "start": 14.281,
+  "end": 14.581
+ },
+ {
+  "word": "twelve",
+  "start": 14.621,
+  "end": 14.884
+ },
+ {
+  "word": "people",
+  "start": 14.924,
+  "end": 15.186
+ },
+ {
+  "word": "were",
+  "start": 15.226,
+  "end": 15.414
+ },
+ {
+  "word": "aboard,",
+  "start": 15.454,
+  "end": 15.754
+ },
+ {
+  "word": "eating,",
+  "start": 15.794,
+  "end": 16.094
+ },
+ {
+  "word": "resting,",
+  "start": 16.134,
+  "end": 16.472
+ },
+ {
+  "word": "and",
+  "start": 16.512,
+  "end": 16.662
+ },
+ {
+  "word": "waiting",
+  "start": 16.702,
+  "end": 17.002
+ },
+ {
+  "word": "for",
+  "start": 17.042,
+  "end": 17.193
+ },
+ {
+  "word": "their",
+  "start": 17.233,
+  "end": 17.458
+ },
+ {
+  "word": "next",
+  "start": 17.498,
+  "end": 17.685
+ },
+ {
+  "word": "shift.",
+  "start": 17.725,
+  "end": 17.988
+ },
+ {
+  "word": "That",
+  "start": 17.988,
+  "end": 18.191
+ },
+ {
+  "word": "evening,",
+  "start": 18.231,
+  "end": 18.596
+ },
+ {
+  "word": "a",
+  "start": 18.636,
+  "end": 18.717
+ },
+ {
+  "word": "storm",
+  "start": 18.757,
+  "end": 19.0
+ },
+ {
+  "word": "pushed",
+  "start": 19.04,
+  "end": 19.324
+ },
+ {
+  "word": "against",
+  "start": 19.364,
+  "end": 19.688
+ },
+ {
+  "word": "the",
+  "start": 19.728,
+  "end": 19.89
+ },
+ {
+  "word": "steel.",
+  "start": 19.93,
+  "end": 20.214
+ },
+ {
+  "word": "Somewhere",
+  "start": 20.214,
+  "end": 20.672
+ },
+ {
+  "word": "below",
+  "start": 20.712,
+  "end": 20.986
+ },
+ {
+  "word": "deck,",
+  "start": 21.026,
+  "end": 21.301
+ },
+ {
+  "word": "in",
+  "start": 21.341,
+  "end": 21.478
+ },
+ {
+  "word": "a",
+  "start": 21.518,
+  "end": 21.61
+ },
+ {
+  "word": "brace",
+  "start": 21.65,
+  "end": 21.925
+ },
+ {
+  "word": "called",
+  "start": 21.965,
+  "end": 22.285
+ },
+ {
+  "word": "D",
+  "start": 22.325,
+  "end": 22.417
+ },
+ {
+  "word": "six,",
+  "start": 22.457,
+  "end": 22.686
+ },
+ {
+  "word": "a",
+  "start": 22.726,
+  "end": 22.817
+ },
+ {
+  "word": "fatigue",
+  "start": 22.857,
+  "end": 23.224
+ },
+ {
+  "word": "crack",
+  "start": 23.264,
+  "end": 23.538
+ },
+ {
+  "word": "had",
+  "start": 23.578,
+  "end": 23.761
+ },
+ {
+  "word": "grown",
+  "start": 23.801,
+  "end": 24.076
+ },
+ {
+  "word": "quietly",
+  "start": 24.116,
+  "end": 24.482
+ },
+ {
+  "word": "for",
+  "start": 24.522,
+  "end": 24.706
+ },
+ {
+  "word": "years,",
+  "start": 24.746,
+  "end": 25.066
+ },
+ {
+  "word": "starting",
+  "start": 25.106,
+  "end": 25.518
+ },
+ {
+  "word": "at",
+  "start": 25.558,
+  "end": 25.695
+ },
+ {
+  "word": "a",
+  "start": 25.735,
+  "end": 25.827
+ },
+ {
+  "word": "small",
+  "start": 25.867,
+  "end": 26.142
+ },
+ {
+  "word": "weld.",
+  "start": 26.182,
+  "end": 26.456
+ },
+ {
+  "word": "Then",
+  "start": 26.456,
+  "end": 26.788
+ },
+ {
+  "word": "the",
+  "start": 26.828,
+  "end": 27.093
+ },
+ {
+  "word": "brace",
+  "start": 27.133,
+  "end": 27.531
+ },
+ {
+  "word": "broke.",
+  "start": 27.571,
+  "end": 28.035
+ },
+ {
+  "word": "The",
+  "start": 28.035,
+  "end": 28.183
+ },
+ {
+  "word": "other",
+  "start": 28.223,
+  "end": 28.445
+ },
+ {
+  "word": "braces",
+  "start": 28.485,
+  "end": 28.744
+ },
+ {
+  "word": "holding",
+  "start": 28.784,
+  "end": 29.079
+ },
+ {
+  "word": "that",
+  "start": 29.119,
+  "end": 29.304
+ },
+ {
+  "word": "leg",
+  "start": 29.344,
+  "end": 29.492
+ },
+ {
+  "word": "failed",
+  "start": 29.532,
+  "end": 29.791
+ },
+ {
+  "word": "under",
+  "start": 29.831,
+  "end": 30.053
+ },
+ {
+  "word": "the",
+  "start": 30.093,
+  "end": 30.241
+ },
+ {
+  "word": "sudden",
+  "start": 30.281,
+  "end": 30.539
+ },
+ {
+  "word": "load,",
+  "start": 30.579,
+  "end": 30.801
+ },
+ {
+  "word": "and",
+  "start": 30.841,
+  "end": 30.989
+ },
+ {
+  "word": "the",
+  "start": 31.029,
+  "end": 31.177
+ },
+ {
+  "word": "leg",
+  "start": 31.217,
+  "end": 31.365
+ },
+ {
+  "word": "tore",
+  "start": 31.405,
+  "end": 31.59
+ },
+ {
+  "word": "away.",
+  "start": 31.63,
+  "end": 31.852
+ },
+ {
+  "word": "Think",
+  "start": 31.852,
+  "end": 32.134
+ },
+ {
+  "word": "of",
+  "start": 32.174,
+  "end": 32.316
+ },
+ {
+  "word": "a",
+  "start": 32.356,
+  "end": 32.45
+ },
+ {
+  "word": "table",
+  "start": 32.49,
+  "end": 32.772
+ },
+ {
+  "word": "losing",
+  "start": 32.812,
+  "end": 33.142
+ },
+ {
+  "word": "one",
+  "start": 33.182,
+  "end": 33.371
+ },
+ {
+  "word": "leg.",
+  "start": 33.411,
+  "end": 33.646
+ },
+ {
+  "word": "It",
+  "start": 33.646,
+  "end": 33.828
+ },
+ {
+  "word": "does",
+  "start": 33.868,
+  "end": 34.17
+ },
+ {
+  "word": "not",
+  "start": 34.21,
+  "end": 34.452
+ },
+ {
+  "word": "fall",
+  "start": 34.492,
+  "end": 34.795
+ },
+ {
+  "word": "politely.",
+  "start": 34.835,
+  "end": 35.441
+ },
+ {
+  "word": "It",
+  "start": 35.441,
+  "end": 35.543
+ },
+ {
+  "word": "tips",
+  "start": 35.583,
+  "end": 35.755
+ },
+ {
+  "word": "toward",
+  "start": 35.795,
+  "end": 36.034
+ },
+ {
+  "word": "the",
+  "start": 36.074,
+  "end": 36.211
+ },
+ {
+  "word": "missing",
+  "start": 36.251,
+  "end": 36.525
+ },
+ {
+  "word": "corner,",
+  "start": 36.565,
+  "end": 36.839
+ },
+ {
+  "word": "and",
+  "start": 36.879,
+  "end": 37.016
+ },
+ {
+  "word": "everything",
+  "start": 37.056,
+  "end": 37.433
+ },
+ {
+  "word": "on",
+  "start": 37.473,
+  "end": 37.576
+ },
+ {
+  "word": "top",
+  "start": 37.616,
+  "end": 37.753
+ },
+ {
+  "word": "slides",
+  "start": 37.793,
+  "end": 38.033
+ },
+ {
+  "word": "with",
+  "start": 38.073,
+  "end": 38.244
+ },
+ {
+  "word": "it.",
+  "start": 38.284,
+  "end": 38.421
+ },
+ {
+  "word": "The",
+  "start": 38.421,
+  "end": 38.581
+ },
+ {
+  "word": "Kielland",
+  "start": 38.621,
+  "end": 38.979
+ },
+ {
+  "word": "listed,",
+  "start": 39.019,
+  "end": 39.338
+ },
+ {
+  "word": "anchor",
+  "start": 39.378,
+  "end": 39.657
+ },
+ {
+  "word": "cables",
+  "start": 39.697,
+  "end": 39.976
+ },
+ {
+  "word": "snapped,",
+  "start": 40.016,
+  "end": 40.374
+ },
+ {
+  "word": "and",
+  "start": 40.414,
+  "end": 40.574
+ },
+ {
+  "word": "twenty",
+  "start": 40.614,
+  "end": 40.892
+ },
+ {
+  "word": "minutes",
+  "start": 40.932,
+  "end": 41.251
+ },
+ {
+  "word": "after",
+  "start": 41.291,
+  "end": 41.53
+ },
+ {
+  "word": "that",
+  "start": 41.57,
+  "end": 41.769
+ },
+ {
+  "word": "first",
+  "start": 41.809,
+  "end": 42.049
+ },
+ {
+  "word": "crack,",
+  "start": 42.089,
+  "end": 42.367
+ },
+ {
+  "word": "it",
+  "start": 42.407,
+  "end": 42.527
+ },
+ {
+  "word": "capsized.",
+  "start": 42.567,
+  "end": 42.965
+ },
+ {
+  "word": "Of",
+  "start": 42.965,
+  "end": 43.101
+ },
+ {
+  "word": "two",
+  "start": 43.141,
+  "end": 43.323
+ },
+ {
+  "word": "hundred",
+  "start": 43.363,
+  "end": 43.725
+ },
+ {
+  "word": "twelve",
+  "start": 43.765,
+  "end": 44.082
+ },
+ {
+  "word": "people",
+  "start": 44.122,
+  "end": 44.44
+ },
+ {
+  "word": "aboard,",
+  "start": 44.48,
+  "end": 44.842
+ },
+ {
+  "word": "eighty-nine",
+  "start": 44.882,
+  "end": 45.426
+ },
+ {
+  "word": "survived.",
+  "start": 45.466,
+  "end": 45.919
+ },
+ {
+  "word": "One",
+  "start": 45.919,
+  "end": 46.092
+ },
+ {
+  "word": "hundred",
+  "start": 46.132,
+  "end": 46.479
+ },
+ {
+  "word": "twenty-three",
+  "start": 46.519,
+  "end": 47.081
+ },
+ {
+  "word": "did",
+  "start": 47.121,
+  "end": 47.295
+ },
+ {
+  "word": "not",
+  "start": 47.335,
+  "end": 47.508
+ },
+ {
+  "word": "come",
+  "start": 47.548,
+  "end": 47.764
+ },
+ {
+  "word": "home.",
+  "start": 47.804,
+  "end": 48.064
+ },
+ {
+  "word": "Investigators",
+  "start": 48.064,
+  "end": 48.589
+ },
+ {
+  "word": "traced",
+  "start": 48.629,
+  "end": 48.892
+ },
+ {
+  "word": "the",
+  "start": 48.932,
+  "end": 49.082
+ },
+ {
+  "word": "failure",
+  "start": 49.122,
+  "end": 49.422
+ },
+ {
+  "word": "to",
+  "start": 49.462,
+  "end": 49.574
+ },
+ {
+  "word": "that",
+  "start": 49.614,
+  "end": 49.802
+ },
+ {
+  "word": "small",
+  "start": 49.842,
+  "end": 50.067
+ },
+ {
+  "word": "weld",
+  "start": 50.107,
+  "end": 50.295
+ },
+ {
+  "word": "and",
+  "start": 50.335,
+  "end": 50.485
+ },
+ {
+  "word": "the",
+  "start": 50.525,
+  "end": 50.675
+ },
+ {
+  "word": "crack",
+  "start": 50.715,
+  "end": 50.94
+ },
+ {
+  "word": "nobody",
+  "start": 50.98,
+  "end": 51.242
+ },
+ {
+  "word": "had",
+  "start": 51.282,
+  "end": 51.432
+ },
+ {
+  "word": "caught.",
+  "start": 51.472,
+  "end": 51.772
+ },
+ {
+  "word": "The",
+  "start": 51.772,
+  "end": 51.926
+ },
+ {
+  "word": "lesson",
+  "start": 51.966,
+  "end": 52.234
+ },
+ {
+  "word": "reshaped",
+  "start": 52.274,
+  "end": 52.619
+ },
+ {
+  "word": "offshore",
+  "start": 52.659,
+  "end": 53.003
+ },
+ {
+  "word": "safety:",
+  "start": 53.043,
+  "end": 53.35
+ },
+ {
+  "word": "inspect",
+  "start": 53.39,
+  "end": 53.696
+ },
+ {
+  "word": "critical",
+  "start": 53.736,
+  "end": 54.081
+ },
+ {
+  "word": "welds,",
+  "start": 54.121,
+  "end": 54.389
+ },
+ {
+  "word": "design",
+  "start": 54.429,
+  "end": 54.697
+ },
+ {
+  "word": "so",
+  "start": 54.737,
+  "end": 54.852
+ },
+ {
+  "word": "one",
+  "start": 54.892,
+  "end": 55.045
+ },
+ {
+  "word": "broken",
+  "start": 55.085,
+  "end": 55.354
+ },
+ {
+  "word": "part",
+  "start": 55.394,
+  "end": 55.585
+ },
+ {
+  "word": "cannot",
+  "start": 55.625,
+  "end": 55.893
+ },
+ {
+  "word": "doom",
+  "start": 55.933,
+  "end": 56.125
+ },
+ {
+  "word": "the",
+  "start": 56.165,
+  "end": 56.318
+ },
+ {
+  "word": "whole",
+  "start": 56.358,
+  "end": 56.588
+ },
+ {
+  "word": "structure,",
+  "start": 56.628,
+  "end": 57.049
+ },
+ {
+  "word": "and",
+  "start": 57.089,
+  "end": 57.242
+ },
+ {
+  "word": "never",
+  "start": 57.282,
+  "end": 57.512
+ },
+ {
+  "word": "trust",
+  "start": 57.552,
+  "end": 57.782
+ },
+ {
+  "word": "steel",
+  "start": 57.822,
+  "end": 58.052
+ },
+ {
+  "word": "just",
+  "start": 58.092,
+  "end": 58.284
+ },
+ {
+  "word": "because",
+  "start": 58.324,
+  "end": 58.63
+ },
+ {
+  "word": "it",
+  "start": 58.67,
+  "end": 58.785
+ },
+ {
+  "word": "looks",
+  "start": 58.825,
+  "end": 59.055
+ },
+ {
+  "word": "solid.",
+  "start": 59.095,
+  "end": 59.363
+ },
+ {
+  "word": "A",
+  "start": 59.363,
+  "end": 59.474
+ },
+ {
+  "word": "table",
+  "start": 59.514,
+  "end": 59.848
+ },
+ {
+  "word": "can",
+  "start": 59.888,
+  "end": 60.111
+ },
+ {
+  "word": "be",
+  "start": 60.151,
+  "end": 60.318
+ },
+ {
+  "word": "replaced.",
+  "start": 60.358,
+  "end": 60.915
+ },
+ {
+  "word": "A",
+  "start": 60.915,
+  "end": 61.079
+ },
+ {
+  "word": "crew",
+  "start": 61.119,
+  "end": 61.528
+ },
+ {
+  "word": "cannot.",
+  "start": 61.568,
+  "end": 62.224
+ },
+ {
+  "word": "That",
+  "start": 62.224,
+  "end": 62.452
+ },
+ {
+  "word": "is",
+  "start": 62.492,
+  "end": 62.629
+ },
+ {
+  "word": "why",
+  "start": 62.669,
+  "end": 62.852
+ },
+ {
+  "word": "the",
+  "start": 62.892,
+  "end": 63.074
+ },
+ {
+  "word": "smallest",
+  "start": 63.114,
+  "end": 63.525
+ },
+ {
+  "word": "crack",
+  "start": 63.565,
+  "end": 63.839
+ },
+ {
+  "word": "deserves",
+  "start": 63.879,
+  "end": 64.29
+ },
+ {
+  "word": "the",
+  "start": 64.33,
+  "end": 64.513
+ },
+ {
+  "word": "closest",
+  "start": 64.553,
+  "end": 64.918
+ },
+ {
+  "word": "look.",
+  "start": 64.958,
+  "end": 65.232
+ }
+]

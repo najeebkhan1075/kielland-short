@@ -1,0 +1,140 @@
+{
+ "full_duration": 65.231583,
+ "sentence_sum_raw": 71.696708,
+ "scale": 0.9098267524361091,
+ "sentences": [
+  {
+   "sentence": "One hidden crack brought down a floating hotel in twenty minutes.",
+   "start": 0.0,
+   "end": 3.196,
+   "duration": 3.196,
+   "words": 11
+  },
+  {
+   "sentence": "On the twenty-seventh of March, nineteen eighty, the Alexander Kielland sat in the Ekofisk field, in the North Sea.",
+   "start": 3.196,
+   "end": 8.657,
+   "duration": 5.461,
+   "words": 19
+  },
+  {
+   "sentence": "It was a semi-submersible accommodation rig, a home for offshore workers, held above the waves on five huge legs.",
+   "start": 8.657,
+   "end": 14.091,
+   "duration": 5.434,
+   "words": 19
+  },
+  {
+   "sentence": "Two hundred twelve people were aboard, eating, resting, and waiting for their next shift.",
+   "start": 14.091,
+   "end": 17.988,
+   "duration": 3.897,
+   "words": 14
+  },
+  {
+   "sentence": "That evening, a storm pushed against the steel.",
+   "start": 17.988,
+   "end": 20.214,
+   "duration": 2.226,
+   "words": 8
+  },
+  {
+   "sentence": "Somewhere below deck, in a brace called D six, a fatigue crack had grown quietly for years, starting at a small weld.",
+   "start": 20.214,
+   "end": 26.456,
+   "duration": 6.243,
+   "words": 22
+  },
+  {
+   "sentence": "Then the brace broke.",
+   "start": 26.456,
+   "end": 28.035,
+   "duration": 1.579,
+   "words": 4
+  },
+  {
+   "sentence": "The other braces holding that leg failed under the sudden load, and the leg tore away.",
+   "start": 28.035,
+   "end": 31.852,
+   "duration": 3.816,
+   "words": 16
+  },
+  {
+   "sentence": "Think of a table losing one leg.",
+   "start": 31.852,
+   "end": 33.646,
+   "duration": 1.794,
+   "words": 7
+  },
+  {
+   "sentence": "It does not fall politely.",
+   "start": 33.646,
+   "end": 35.441,
+   "duration": 1.794,
+   "words": 5
+  },
+  {
+   "sentence": "It tips toward the missing corner, and everything on top slides with it.",
+   "start": 35.441,
+   "end": 38.421,
+   "duration": 2.981,
+   "words": 13
+  },
+  {
+   "sentence": "The Kielland listed, anchor cables snapped, and twenty minutes after that first crack, it capsized.",
+   "start": 38.421,
+   "end": 42.965,
+   "duration": 4.544,
+   "words": 15
+  },
+  {
+   "sentence": "Of two hundred twelve people aboard, eighty-nine survived.",
+   "start": 42.965,
+   "end": 45.919,
+   "duration": 2.954,
+   "words": 8
+  },
+  {
+   "sentence": "One hundred twenty-three did not come home.",
+   "start": 45.919,
+   "end": 48.064,
+   "duration": 2.145,
+   "words": 7
+  },
+  {
+   "sentence": "Investigators traced the failure to that small weld and the crack nobody had caught.",
+   "start": 48.064,
+   "end": 51.772,
+   "duration": 3.708,
+   "words": 14
+  },
+  {
+   "sentence": "The lesson reshaped offshore safety: inspect critical welds, design so one broken part cannot doom the whole structure, and never trust steel just because it looks solid.",
+   "start": 51.772,
+   "end": 59.363,
+   "duration": 7.59,
+   "words": 27
+  },
+  {
+   "sentence": "A table can be replaced.",
+   "start": 59.363,
+   "end": 60.915,
+   "duration": 1.552,
+   "words": 5
+  },
+  {
+   "sentence": "A crew cannot.",
+   "start": 60.915,
+   "end": 62.224,
+   "duration": 1.309,
+   "words": 3
+  },
+  {
+   "sentence": "That is why the smallest crack deserves the closest look.",
+   "start": 62.224,
+   "end": 65.232,
+   "duration": 3.008,
+   "words": 10
+  }
+ ]
+}

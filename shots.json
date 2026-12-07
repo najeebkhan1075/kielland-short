@@ -1,0 +1,61 @@
+{
+ "duration_s": 65.232,
+ "flash": [
+  96,
+  100
+ ],
+ "fps": 30,
+ "note": "1 hook five-leg flotel golden, 2 Ekofisk setting neighbour platform, 3 workers deck storm rising, 4 D6 brace crack cutaway, 5 brace breaks leg separates structure only, 6 table-leg analogy park, 7 distant listing/capsize no people, 8 memorial lights reveal rescue boat, 9 weld inspection then intact rig lesson, 10 123 memorial lights golden crew platform",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 96
+  },
+  {
+   "id": 2,
+   "a": 96,
+   "b": 423
+  },
+  {
+   "id": 3,
+   "a": 423,
+   "b": 607
+  },
+  {
+   "id": 4,
+   "a": 607,
+   "b": 794
+  },
+  {
+   "id": 5,
+   "a": 794,
+   "b": 956
+  },
+  {
+   "id": 6,
+   "a": 956,
+   "b": 1153
+  },
+  {
+   "id": 7,
+   "a": 1153,
+   "b": 1289
+  },
+  {
+   "id": 8,
+   "a": 1289,
+   "b": 1442
+  },
+  {
+   "id": 9,
+   "a": 1442,
+   "b": 1781
+  },
+  {
+   "id": 10,
+   "a": 1781,
+   "b": 1957
+  }
+ ]
+}
